@@ -15,21 +15,21 @@ const areas = [
     title: "Math & Academic Learning",
     copy: "Strengthening academic skills and connecting classroom concepts to everyday situations.",
     href: "/math-academic-learning",
-    className: "grid-paper-blue border border-blue/20",
+    className: "bg-light-blue border border-blue/20",
     light: false,
   },
   {
     title: "Financial & Workforce Readiness",
     copy: "Helping young people move beyond financial knowledge toward meaningful action, stronger financial foundations, and workplace preparation.",
     href: "/financial-workforce-readiness",
-    className: "grid-paper-navy text-light-blue",
+    className: "bg-navy text-light-blue",
     light: true,
   },
   {
     title: "Younger Learner Resources",
     copy: "Introducing important concepts through books, characters, activities, and age-appropriate educational experiences.",
     href: "/younger-learner-resources",
-    className: "grid-paper-cream border border-gold",
+    className: "bg-cream border border-gold",
     light: false,
   },
 ]
@@ -76,7 +76,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section aria-labelledby="founder-title" className="grid-paper-cream border-y border-gold/50">
+      <section aria-labelledby="founder-title" className="bg-cream border-y border-gold/50">
         <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 md:px-6 md:py-20 lg:grid-cols-[0.75fr_1.25fr] lg:items-center">
           <ArtPlaceholder
             label="Founder photograph"
@@ -142,7 +142,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section aria-labelledby="approach-title" className="grid-paper-blue border-y border-blue/20">
+      <section aria-labelledby="approach-title" className="bg-light-blue border-y border-blue/20">
         <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 md:px-6 md:py-20 lg:grid-cols-2 lg:items-center">
           <div className="flex flex-col gap-8">
             <SectionHeading id="approach-title" eyebrow="Our Approach" title="Learn. Earn. Lead." />

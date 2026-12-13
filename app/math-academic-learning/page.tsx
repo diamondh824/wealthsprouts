@@ -107,7 +107,7 @@ export default function MathPage() {
       <section
         id="math-behind-the-money"
         aria-labelledby="mbm-title"
-        className="grid-paper-blue scroll-mt-24 border-y border-blue/20"
+        className="bg-light-blue scroll-mt-24 border-y border-blue/20"
       >
         <div className="mx-auto flex max-w-7xl flex-col gap-10 px-4 py-14 md:px-6 md:py-20">
           <div className="flex flex-col gap-6">
@@ -191,7 +191,7 @@ export default function MathPage() {
               </>
             }
           />
-          <div className="grid-paper-cream flex flex-col items-start gap-4 rounded-xl border-2 border-dashed border-gold p-8">
+          <div className="bg-cream flex flex-col items-start gap-4 rounded-xl border-2 border-dashed border-gold p-8">
             <FileDown aria-hidden="true" className="size-10 text-blue" />
             <StatusBadge>In Development</StatusBadge>
             <p className="font-heading text-2xl font-bold text-navy">New learning resources are being developed.</p>
@@ -206,7 +206,7 @@ export default function MathPage() {
       <section
         id="academic-support"
         aria-labelledby="support-title"
-        className="grid-paper-cream scroll-mt-24 border-t border-gold/50"
+        className="bg-cream scroll-mt-24 border-t border-gold/50"
       >
         <div className="mx-auto flex max-w-7xl flex-col gap-10 px-4 py-14 md:px-6 md:py-20">
           <SectionHeading

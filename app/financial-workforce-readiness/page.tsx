@@ -110,7 +110,7 @@ export default function FinancialPage() {
         eyebrow="Go Beyond Basic Financial Education. Move From Knowledge to Action."
         title="Financial Knowledge Is the Beginning. Real-World Progress Is the Goal."
         aside={
-          <div className="grid-paper-navy flex flex-col gap-4 rounded-xl p-6 text-light-blue md:p-8">
+          <div className="bg-navy flex flex-col gap-4 rounded-xl p-6 text-light-blue md:p-8">
             <StatusBadge>Program in Development {"\u2014"} Future Launch</StatusBadge>
             <p className="font-heading text-2xl font-bold text-paper">Built for ages 14{"\u2013"}24</p>
             <p>
@@ -152,7 +152,7 @@ export default function FinancialPage() {
               <li
                 key={s.name}
                 className={`relative flex flex-col gap-3 rounded-xl p-6 ${
-                  i === 2 ? "bg-navy text-light-blue" : i === 1 ? "bg-blue text-paper" : "grid-paper-blue border border-blue/20"
+                  i === 2 ? "bg-navy text-light-blue" : i === 1 ? "bg-blue text-paper" : "bg-light-blue border border-blue/20"
                 }`}
               >
                 <span className={`font-heading text-sm font-bold ${i === 0 ? "text-blue" : "text-gold"}`}>
@@ -171,7 +171,7 @@ export default function FinancialPage() {
         </div>
       </section>
 
-      <section aria-labelledby="financial-title" className="grid-paper-blue border-y border-blue/20">
+      <section aria-labelledby="financial-title" className="bg-light-blue border-y border-blue/20">
         <div className="mx-auto flex max-w-7xl flex-col gap-10 px-4 py-14 md:px-6 md:py-20">
           <SectionHeading id="financial-title" eyebrow="Financial Readiness" title="Six Areas, Each With a Practical Next Step." />
           <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
@@ -215,7 +215,7 @@ export default function FinancialPage() {
         </div>
       </section>
 
-      <section aria-labelledby="toolkit-title" className="grid-paper-cream border-y border-gold/50">
+      <section aria-labelledby="toolkit-title" className="bg-cream border-y border-gold/50">
         <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 md:px-6 md:py-20 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
           <div className="flex flex-col gap-6">
             <SectionHeading
@@ -265,7 +265,7 @@ export default function FinancialPage() {
         </div>
       </section>
 
-      <section aria-labelledby="who-title" className="grid-paper-blue border-y border-blue/20">
+      <section aria-labelledby="who-title" className="bg-light-blue border-y border-blue/20">
         <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 md:px-6 md:py-20 lg:grid-cols-2">
           <SectionHeading
             id="who-title"
@@ -311,7 +311,7 @@ export default function FinancialPage() {
         </div>
       </section>
 
-      <section id="interest-form" aria-labelledby="form-title" className="grid-paper-cream scroll-mt-24 border-t border-gold/50">
+      <section id="interest-form" aria-labelledby="form-title" className="bg-cream scroll-mt-24 border-t border-gold/50">
         <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 md:px-6 md:py-20 lg:grid-cols-[0.8fr_1.2fr]">
           <div className="flex flex-col gap-5">
             <StatusBadge>Join the Interest List</StatusBadge>

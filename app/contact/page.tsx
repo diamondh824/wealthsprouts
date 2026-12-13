@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <section className="grid-paper">
+    <section className="bg-light-blue">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 md:px-6 md:py-20 lg:grid-cols-[0.8fr_1.2fr]">
         <div className="flex flex-col gap-6">
           <Eyebrow>Contact</Eyebrow>

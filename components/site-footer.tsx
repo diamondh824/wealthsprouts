@@ -4,7 +4,7 @@ import { footerNav, site } from "@/lib/site"
 
 export function SiteFooter() {
   return (
-    <footer className="grid-paper-navy text-light-blue">
+    <footer className="bg-navy text-light-blue">
       <div className="mx-auto flex max-w-7xl flex-col gap-10 px-4 py-14 md:px-6 lg:flex-row lg:justify-between">
         <div className="flex max-w-sm flex-col gap-4">
           <div className="w-fit rounded-lg bg-paper p-3">

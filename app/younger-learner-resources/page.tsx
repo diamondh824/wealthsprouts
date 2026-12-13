@@ -90,7 +90,7 @@ export default function YoungerLearnersPage() {
         </div>
       </section>
 
-      <section id="money-maggie" aria-labelledby="maggie-title" className="grid-paper-blue scroll-mt-24 border-y border-blue/20">
+      <section id="money-maggie" aria-labelledby="maggie-title" className="bg-light-blue scroll-mt-24 border-y border-blue/20">
         <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 md:px-6 md:py-20 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
           <div className="flex flex-col gap-6">
             <StatusBadge>In Development</StatusBadge>
@@ -151,7 +151,7 @@ export default function YoungerLearnersPage() {
         </div>
       </section>
 
-      <section id="updates" aria-labelledby="updates-title" className="grid-paper-cream scroll-mt-24 border-t border-gold/50">
+      <section id="updates" aria-labelledby="updates-title" className="bg-cream scroll-mt-24 border-t border-gold/50">
         <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 md:px-6 md:py-20 lg:grid-cols-[0.8fr_1.2fr]">
           <div className="flex flex-col gap-5">
             <StatusBadge>Join the Interest List</StatusBadge>

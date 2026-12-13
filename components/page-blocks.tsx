@@ -16,7 +16,7 @@ export function PageHero({
   aside?: React.ReactNode
   tone?: "white" | "blue" | "cream"
 }) {
-  const bg = tone === "blue" ? "grid-paper-blue" : tone === "cream" ? "grid-paper-cream" : "grid-paper"
+  const bg = tone === "blue" ? "bg-light-blue" : tone === "cream" ? "bg-cream" : "bg-paper"
   return (
     <section className={`${bg} border-b border-border`}>
       <div
@@ -44,7 +44,7 @@ export function CtaBand({
   children: React.ReactNode
 }) {
   return (
-    <section className="grid-paper-navy">
+    <section className="bg-navy">
       <div className="mx-auto flex max-w-7xl flex-col gap-6 px-4 py-16 md:px-6 md:py-20 lg:flex-row lg:items-end lg:justify-between">
         <div className="flex max-w-2xl flex-col gap-4">
           <h2 className="text-balance text-3xl font-bold leading-tight text-paper! md:text-4xl">{title}</h2>
@@ -71,7 +71,7 @@ export function ArtPlaceholder({
     <div
       role="img"
       aria-label={`${label}: ${note}`}
-      className={`${tone === "cream" ? "grid-paper-cream" : "grid-paper-blue"} flex flex-col items-center justify-center gap-3 rounded-xl border-2 border-dashed border-navy/25 p-8 text-center ${className}`}
+      className={`${tone === "cream" ? "bg-cream" : "bg-light-blue"} flex flex-col items-center justify-center gap-3 rounded-xl border-2 border-dashed border-navy/25 p-8 text-center ${className}`}
     >
       <ImageIcon aria-hidden="true" className="size-8 text-blue" />
       <p className="font-heading text-lg font-bold text-navy">{label}</p>

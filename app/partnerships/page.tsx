@@ -97,7 +97,7 @@ export default function PartnershipsPage() {
                 <p className="text-pretty text-sm">{copy}</p>
               </li>
             ))}
-            <li className="grid-paper-cream flex flex-col justify-center gap-3 rounded-xl border border-gold p-6">
+            <li className="bg-cream flex flex-col justify-center gap-3 rounded-xl border border-gold p-6">
               <BookMarked aria-hidden="true" className="size-7 text-navy" />
               <p className="font-heading text-lg font-bold text-navy">{"Don't see your organization type?"}</p>
               <ButtonLink href="#inquiry" variant="text" arrow className="justify-start">
@@ -108,7 +108,7 @@ export default function PartnershipsPage() {
         </div>
       </section>
 
-      <section aria-labelledby="opps-title" className="grid-paper-navy">
+      <section aria-labelledby="opps-title" className="bg-navy">
         <div className="mx-auto flex max-w-7xl flex-col gap-10 px-4 py-14 md:px-6 md:py-20">
           <SectionHeading
             id="opps-title"
@@ -136,7 +136,7 @@ export default function PartnershipsPage() {
         </div>
       </section>
 
-      <section id="inquiry" aria-labelledby="inquiry-title" className="grid-paper-cream scroll-mt-24">
+      <section id="inquiry" aria-labelledby="inquiry-title" className="bg-cream scroll-mt-24">
         <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 md:px-6 md:py-20 lg:grid-cols-[0.7fr_1.3fr]">
           <SectionHeading
             id="inquiry-title"

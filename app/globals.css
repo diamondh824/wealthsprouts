@@ -21,8 +21,7 @@
   --ring: var(--blue);
   --radius: 0.75rem;
 
-  --grid-fine: color-mix(in srgb, var(--blue) 9%, transparent);
-  --grid-bold: color-mix(in srgb, var(--blue) 16%, transparent);
+  --grid-fine: color-mix(in srgb, var(--blue) 7%, transparent);
 }
 
 @theme inline {
@@ -53,54 +52,12 @@
   --font-heading: var(--font-display);
 }
 
+/* Faint academic accent: use sparingly, never as a default section background. */
 @utility grid-paper {
-  background-color: var(--white);
   background-image:
-    linear-gradient(to right, var(--grid-bold) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--grid-bold) 1px, transparent 1px),
     linear-gradient(to right, var(--grid-fine) 1px, transparent 1px),
     linear-gradient(to bottom, var(--grid-fine) 1px, transparent 1px);
-  background-size:
-    120px 120px,
-    120px 120px,
-    24px 24px,
-    24px 24px;
-}
-
-@utility grid-paper-blue {
-  background-color: var(--light-blue);
-  background-image:
-    linear-gradient(to right, color-mix(in srgb, var(--blue) 18%, transparent) 1px, transparent 1px),
-    linear-gradient(to bottom, color-mix(in srgb, var(--blue) 18%, transparent) 1px, transparent 1px),
-    linear-gradient(to right, color-mix(in srgb, var(--white) 70%, transparent) 1px, transparent 1px),
-    linear-gradient(to bottom, color-mix(in srgb, var(--white) 70%, transparent) 1px, transparent 1px);
-  background-size:
-    120px 120px,
-    120px 120px,
-    24px 24px,
-    24px 24px;
-}
-
-@utility grid-paper-cream {
-  background-color: var(--cream);
-  background-image:
-    linear-gradient(to right, color-mix(in srgb, var(--gold) 30%, transparent) 1px, transparent 1px),
-    linear-gradient(to bottom, color-mix(in srgb, var(--gold) 30%, transparent) 1px, transparent 1px);
-  background-size: 24px 24px;
-}
-
-@utility grid-paper-navy {
-  background-color: var(--navy);
-  background-image:
-    linear-gradient(to right, color-mix(in srgb, var(--white) 9%, transparent) 1px, transparent 1px),
-    linear-gradient(to bottom, color-mix(in srgb, var(--white) 9%, transparent) 1px, transparent 1px),
-    linear-gradient(to right, color-mix(in srgb, var(--white) 4%, transparent) 1px, transparent 1px),
-    linear-gradient(to bottom, color-mix(in srgb, var(--white) 4%, transparent) 1px, transparent 1px);
-  background-size:
-    120px 120px,
-    120px 120px,
-    24px 24px,
-    24px 24px;
+  background-size: 28px 28px;
 }
 
 @layer base {

@@ -19,7 +19,7 @@ export default function ResourcesPage() {
       >
         <ThirdPartyNotice />
       </PageHero>
-      <section aria-label="Resources" className="grid-paper-blue">
+      <section aria-label="Resources" className="bg-light-blue">
         <div className="mx-auto max-w-7xl px-4 py-12 md:px-6 md:py-16">
           <ResourceHub />
         </div>
